@@ -111,3 +111,4 @@ with gr.Blocks(title="FlashSlide – PDF to Flashcards", theme=gr.themes.Soft())
 
 if __name__ == "__main__":
     demo.launch()
+# not sure why
